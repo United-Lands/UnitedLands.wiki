@@ -34,7 +34,3 @@ Shows your balance, or another player's.
 ### `/pay <player> <amount>` (also `/paymoney`)
 Sends money from your balance to another citizen. The amount must be positive and you need enough money. The recipient is notified if they are online.
 
-## Web
-
-### `/ulweb login <code>`
-Confirms a login on the UnitedLands web interface. The website shows you a code; enter it here to link the session to your Minecraft account. Codes expire after a short time.
