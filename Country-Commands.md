@@ -59,10 +59,11 @@ Removes a settlement from your country. Rank permission: `country.releasesettlem
 |---|---|---|
 | `/country deposit <amount>` | Moves money from your balance into the country bank. | none, any citizen |
 | `/country withdraw <amount>` | Moves money from the country bank to your balance. | `country.withdraw` |
-| `/country set taxes <percentage>` | Sets the daily tax that settlements pay to the country. | `country.settaxes` |
+| `/country set taxes <percentage>` | Sets the automatic tax that settlements pay to the country. | `country.settaxes` |
 
 - A deposit that brings a bankrupt country back above the threshold (10,000 by default) ends the bankruptcy.
 - `set taxes` accepts either a percentage (`15` = 15%) or a fraction (`0.15` = 15%). Any value of 1 or less counts as a fraction, so `1` means 100%. Values outside the server's allowed range are clamped.
+- Taxes are automatically taken from any deposit into the bank of a country settlement (e.g. with a tax of 10%, any deposit into any settlement bank will automatically transfer 10% of the value to the country bank).
 
 ## Country settings
 
