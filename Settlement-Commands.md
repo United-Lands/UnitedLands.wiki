@@ -63,10 +63,11 @@ Turns on flight. You need a flight permission on the server (`united.lands.fligh
 |---|---|---|
 | `/settlement deposit <amount>` | Moves money from your balance into the settlement bank. | none, any citizen |
 | `/settlement withdraw <amount>` | Moves money from the settlement bank to your balance. | `settlement.withdraw` |
-| `/settlement set taxes <percentage>` | Sets the daily tax for citizens. | `settlement.settaxes` |
+| `/settlement set taxes <percentage>` | Sets the automatic income tax for citizens. | `settlement.settaxes` |
 
 - A deposit that brings a bankrupt settlement back above the threshold (5,000 by default) ends the bankruptcy.
 - `set taxes` accepts either a percentage (`15` = 15%) or a fraction (`0.15` = 15%). Any value of 1 or less counts as a fraction, so `1` means 100%. Values outside the server's allowed range are clamped to the nearest limit.
+- Taxes are automatically taken from any trade-based player income (NPC trading ot chest-shop trading). For example, a tax of 10% means that whenever a player gets money from a successful trade order or chestshop action, 10% of it will be deducted and placed in the settlement bank instead.
 
 ## Settlement settings
 
