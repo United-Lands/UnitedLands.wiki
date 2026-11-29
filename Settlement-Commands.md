@@ -137,7 +137,7 @@ Gives a rank to, or takes a rank from, a citizen of your settlement. Default ran
 ### `/settlement joincountry`
 Joins the country that owns your settlement's region. Rank permission: `settlement.joincountry`. Your settlement must not already be in a country, and the country must not be bankrupt. Requires confirmation.
 
-To leave a country, the country has to release the settlement (`/country release`, see [[Country Commands]]).
+To leave a country, the country has to release the settlement (`/country release`, see [[Country Commands]]). With UnitedWars active, the settlement can also revolt against the country to gain independence.
 
 ## Merging settlements
 
@@ -183,5 +183,3 @@ These are the defaults from `permissions.yml`. Your server may have changed them
 | `settlement.merge` | ✔ | | |
 | `settlement.plot.sell` / `evict` / `trust` / `permissions` / `toggle` | ✔ | ✔ | |
 | `settlement.plot.settype` (+ freehold, inn, bank, arena) | ✔ | | |
-
-The `landlord`, `banker` and `noble` ranks have no permissions by default.
