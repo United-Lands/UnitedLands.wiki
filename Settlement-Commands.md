@@ -53,7 +53,7 @@ Turns on flight. You need a flight permission on the server (`united.lands.fligh
 | `/settlement autoclaim <on\|off>` | Claims chunks automatically as you walk. | `settlement.claim` |
 | `/settlement unclaim` | Gives up the chunk you're standing in. | `settlement.unclaim` |
 
-- Claims are paid from the settlement bank. Unless the server allows it, settlements can't claim across the border of their home region.
+- Claims are paid from the settlement bank. Unless the server allows it, settlements can't claim across the border of their home region. If they can, the other region needs to be either unowned or be part is the same country.
 - To turn `autoclaim` on, you must be standing in one of your settlement's chunks. `autoclaim off` always works.
 - You can't unclaim the home chunk or a chunk that holds the spawn or the visitor spawn.
 
