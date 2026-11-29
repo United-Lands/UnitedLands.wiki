@@ -31,7 +31,7 @@ There are no separate admin citizen commands. To add or remove a player from a s
 - `<argument>`: required.
 - `[argument]`: optional.
 - `a|b`: pick one of the options.
-- Names with spaces are written with underscores, e.g. `New_Haven`.
+- Names usually require spaces written as underscores, e.g. `New_Haven`, to be recognized as a single argument. Exceptions (like settlement boards) are marked.
 
 ## Things that apply to most commands
 
